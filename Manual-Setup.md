@@ -1,5 +1,3 @@
-## Manual setup
-
 If you don't want to use the automatic setup scripts you can follow these alternative steps to do the manual setup.
 
 ### 1) Get the latest version
