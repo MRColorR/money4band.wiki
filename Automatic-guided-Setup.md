@@ -1,4 +1,3 @@
-## How to run (guided setup)
 ### 1) Get the latest version
 Using your preferred method get the latest version of this project and unzip it.
 For example you can download the zip of the project using the following command in a linux or windows terminal:
