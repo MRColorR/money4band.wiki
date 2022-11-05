@@ -2,10 +2,7 @@ If you don't want to use the automatic setup scripts you can follow these altern
 
 ### 1) Get the latest version
 Using your preferred method get the latest version of this project and unzip it.
-For example you can download the zip of the project using the following command in a linux or windows terminal:
-```bash
-curl -o Money4Band.zip https://github.com/MRColorR/money4band/archive/refs/heads/main.zip
-```
+For example you can go to the [Releases](https://github.com/MRColorR/money4band/releases) tab to download the latest version.
 ### 2) Register an account on the app's sites using the following links
 Using the following referral links, register on the apps' sites. You should also receive a welcome bonus and at the same time you will effortlessly show that you appreciate my work (thank you so much).
 - Go to [Earnapp](https://earnapp.com/i/3zulx7k)
