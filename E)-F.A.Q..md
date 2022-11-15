@@ -5,3 +5,5 @@ Anyway the apps developers states that Apps shouldn't gather any sensitive data 
 ## How many resources does it use?
 The resources used are minimal both in terms of hardware resources used (CPU, RAM, Disk Space) and in terms of internet bandwidth used. In my tests on PC and Raspberry, the consumption on the CPU after the start-up phase is negligible, the maximum RAM occupied has always remained below 500 MB and the use of the internet bandwidth, due to the nature of the apps, has not been continuous but is sporadic and never exceeded more than 1 Mbps overall.
 
+## How to increase earnings?
+If you have several ip, you can run a stack on each ip to increase revenue, but running several time this stack on same ip should not give you more. You can also install some of this apps on your smartphone and use also your mobile network to earn.
