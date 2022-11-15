@@ -1,6 +1,9 @@
 ## How it works?
 It leverages the unused internet bandwidth allowing you to make money with something you have and would otherwise be wasted.
 
+## What information do the apps require for signup and work correctly?
+The minimum information required for registration is an email address and password. If you want to be paid via paypal/webmoney/payeer/crypto you will then need to enter the relevant email or wallet address at the time of withdrawal. If, on the other hand, payment methods such as gift cards or prepaid cards are chosen, no further information should be needed. Apps shouldn't gather any sensitive data from users. The only data  they will have is what will be necessary for their services. This includes for example your email address and your IP address.
+
 ## Is it safe?
 The use of containers instead of apps directly installed on the host system increases security and privacy.
 Anyway the apps developers states that Apps shouldn't gather any sensitive data from users. The only data  they will have is what will be necessary for their services. This includes for example your email address and your IP address. Apps' connection should be inaccessible by outsiders and fully encrypted. All of them use a very small percentage of your unused internet bandwidth to perform searches such as Price Comparison, Brand Protection, Web Scraping, Ad Verification, QA Testing, and so on. According to the creators of the various apps used here, all of these activities are safe and carried out only on behalf of verified customers who have passed their security standards such as companies and brands that have business relationships with them; So their use should be safe and risk-free. Visit the apps webpages to get more details. 
