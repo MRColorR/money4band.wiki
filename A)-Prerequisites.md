@@ -11,7 +11,7 @@ sudo docker run --privileged --rm tonistiigi/binfmt --install all
 ```
 You can also make a service to run the emulation layer at system startup (this should be needed only on arm devices): To do so open a terminal in the project root folder and then copy the docker.binfmt.service file in /etc/systemmd/system and finally enable its service using the following commands:
 ```bash
-sudo cp ${PWD}/.resources/.files/docker.binfmt.service /etc/systemd/system
+sudo cp "$PWD/.resources/.files/docker.binfmt.service" /etc/systemd/system
 sudo systemctl enable docker.binfmt.service
 sudo systemctl start docker.binfmt.service
 ```
