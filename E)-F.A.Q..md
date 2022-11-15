@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 ## Is it safe?
 The use of containers instead of apps directly installed on the host system increases security and privacy.
 Anyway the apps developers states that Apps shouldn't gather any sensitive data from users. The only data  they will have is what will be necessary for their services. This includes for example your email address and your IP address. Apps' connection should be inaccessible by outsiders and fully encrypted.  Visit the apps webpages to get more details. 
