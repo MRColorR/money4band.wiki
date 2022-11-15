@@ -1,5 +1,5 @@
 ## How it works?
-Short version: it uses unused internet bandwidth allowing you to make money with something you have and would otherwise be wasted.
+It leverages the unused internet bandwidth allowing you to make money with something you have and would otherwise be wasted.
 
 ## Is it safe?
 The use of containers instead of apps directly installed on the host system increases security and privacy.
