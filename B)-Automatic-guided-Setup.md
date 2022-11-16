@@ -1,9 +1,8 @@
 ### 1) Get the latest version
 Using your preferred method get the latest version of this project and unzip it.
-For example you can go to the [Releases](https://github.com/MRColorR/money4band/releases) tab to download the latest version.
-### 2) Register an account on the app's sites using the following links
+For example you can go to the [Releases](https://github.com/MRColorR/money4band/releases) to download the latest version.
+### 2) Register an account on the app's sites using the following links.
 Using the following referral links, register on the apps' sites. You should also receive a welcome bonus and at the same time you will effortlessly show that you appreciate my work (thank you so much).
-
 - [x] If you are using login with google, remember to set also a password for your app account!
 - Go to [Earnapp](https://earnapp.com/i/3zulx7k)
 - Go to [HoneyGain](https://r.honeygain.me/MINDL15721)
@@ -21,16 +20,15 @@ sudo chmod +x runme.sh
 bash ./runme.sh
 ```
 
-
 * (On Windows) Open a Powershell (as Administrator) in the project folder or navigate to it then use the following commands to set the execution policy and run the guided script to configure the .env file and then start the stack:
 ```pwsh
 set-executionpolicy -scope CurrentUser -executionPolicy Bypass -Force
 .\runme.ps1
 ```
 
-In any case, within the script menu there are many options dedicated to:
+Within the script menu there are many options dedicated to:
 - Register for the various apps,
-- Automatically install docker for the less experienced who cannot perform the recommended manual installation,
+- Automatically install docker for the less experienced who cannot perform the manual installation,
 - Setup of the .env file,
 - Application stack start/stop helper,
 - Tools to reset the configurations made in case of problems.
