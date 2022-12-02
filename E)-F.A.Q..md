@@ -22,3 +22,6 @@
 - You can also install some of this apps on your smartphone and use also your mobile network to earn. 
 - The greatest increase in earnings occurs with the increase in the IP addresses used at the same time (for example home wifi network with a raspberry or a pc and mobile network on the smartphone). Some apps also allow you to increase earnings by using multiple devices connected to the same network (same public IP) but not all of them so the increase is minor. 
 - In addition, always connected users are rewarded more than intermittent ones, they receive more traffic over time and so more money per hour.
+
+## Can i use proxies to increase revenue by running multiple instances on the same machine or to mask my ip?
+- Yes you can, the project supports the use of various types of proxies. It is recommended to use high quality, private and possibly residential proxies. If you use regular proxies, be aware that not all apps allow you to use proxies and some may pay you less or may not work.
