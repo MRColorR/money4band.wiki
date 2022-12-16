@@ -15,12 +15,12 @@
 - The resources used are minimal both in terms of hardware resources used (CPU, RAM, Disk Space) and in terms of internet bandwidth used. In my tests on PC and Raspberry, the consumption on the CPU after the start-up phase is negligible, the maximum RAM occupied has always remained below 500 MB and the use of the internet bandwidth, due to the nature of the apps, has not been continuous but is sporadic and never exceeded more than 1 Mbps overall.
 
 ## How much is the monthly income?
-- The gain depends on the type of ip address used, the region it belongs to and the number of devices/ip addresses used. Moreover, once the devices have been up and running for some time, traffic and earnings will go up. you earn up to around $15-20 a month, total gains also depends a lot on uptime and network quality. As an example, with a Raspberry Pi3 and an Android smartphone both on 24/7, the average monthly passive income in my case is around $20.
+- The gain depends on the type of IP address used, the region it belongs to and the number of devices/IP addresses used. Moreover, once the devices have been up and running for some time, traffic and earnings will go up. You could earn up to around $15-20 a month, total gains also depends a lot on uptime and network quality. As an example, with a Raspberry Pi3 and an Android smartphone both on 24/7, the average monthly passive income in my case is around $20.
 
 ## How to increase earnings?
-- If you have several IP addresses, you can run a stack on each IP to increase revenue, but running several time this stack on same ip should not give you much more. 
-- You can also install some of this apps on your smartphone and use also your mobile network to earn. 
-- The greatest increase in earnings occurs with the increase in the IP addresses used at the same time (for example home wifi network with a raspberry or a pc and mobile network on the smartphone). Some apps also allow you to increase earnings by using multiple devices connected to the same network (same public IP) but not all of them so the increase is minor. 
+- If you have several IP addresses, you can run a stack on each IP to increase revenue, but running several time this stack on same IP should not give you much more. 
+- You can also install some of these apps on your smartphone and use also your mobile network to earn. 
+- The greatest increase in earnings occurs with the increase in the IP addresses used at the same time (for example home wifi network with a raspberry or a PC and mobile network on the smartphone). Some apps also allow you to increase earnings by using multiple devices connected to the same network (same public IP) but not all of them so the increase is minor. 
 - In addition, always connected users are rewarded more than intermittent ones, they receive more traffic over time and so more money per hour.
 
 ## Can i use proxies to increase revenue by running multiple instances on the same machine or to mask my ip?
