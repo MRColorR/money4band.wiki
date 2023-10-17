@@ -1,8 +1,13 @@
 If you don't want to use the automatic setup scripts you can follow these alternative steps to do the manual setup.
 
 ### 1) Get the latest version
-Using your preferred method get the latest version of this project and unzip it.
-For example you can go to the [Releases](https://github.com/MRColorR/money4band/releases) tab to download the latest version.
+Using your preferred method get the latest version of this project.
+- Option 1) git clone the project.
+- Option 2) Download the latest version from [Releases](https://github.com/MRColorR/money4band/releases) page.
+- Option 3) (Linux/MacOS) use a bash command like: 
+  - ```wget https://github.com/MRColorR/money4band/archive/refs/heads/main.zip && unzip main.zip```
+- Option 4) (Windows) use a pwsh command like: 
+  - ```Invoke-WebRequest -Uri https://github.com/MRColorR/money4band/archive/refs/heads/main.zip -OutFile main.zip; Expand-Archive -Path main.zip -DestinationPath .\```
 ### 2) Register an account on the app's sites using the following links
 Using the following referral links, register on the apps' sites. You should also receive a welcome bonus and at the same time you will effortlessly show that you appreciate my work (thank you so much).
 - [x] If you are using login with google, remember to set also a password for your app account!
