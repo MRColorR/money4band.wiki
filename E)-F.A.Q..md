@@ -14,6 +14,14 @@
 - The minimum information required for registration is an email address and password.
 - If you want to be paid via paypal/webmoney/payeer/crypto you will then need to enter the relevant email or wallet address at the time of withdrawal. If, on the other hand, payment methods such as gift cards or prepaid cards are chosen, no further information should be needed.
 
+## Can I run Money4Band on multiple devices?
+- Yes, you can run Money4Band on multiple devices to increase your earnings:
+  - Different Devices: PCs, Laptops, Raspberry Pis, Smartphones
+  - Multiple Networks: Home/residential IPs, Mobile IPs, Datacenter IPs (accepetd by some apps), Proxy IPs (accepetd by some apps)
+- Considerations:
+  - Same IP Limitations: Running multiple instances on the same IP may not significantly increase earnings.
+  - App Policies: Some apps limit the number of devices per account or IP.
+
 ## Is it safe to run these apps in M4B or directly on the host system?
 - The use of containers instead of apps directly installed on the host system increases security and privacy.
 - Anyway the apps developers states that Apps shouldn't gather any sensitive data from users. The only data they will have is what will be necessary for their services. This includes for example your email address and your IP address. 
