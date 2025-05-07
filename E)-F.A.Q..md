@@ -136,6 +136,8 @@ Most apps offer multiple payout options:
 - 📉 Be aware of minimum payout thresholds.
 - ⏳ Payments are usually processed automatically.
 
+---
+
 ## 💡 Feature Requests and Project Scope
 
 We love hearing new ideas from the community! 🙌 However, as a community-driven project, we prioritize feature requests that benefit the majority of users. Each new feature requires careful planning, development, and long-term maintenance, so we must ensure that it serves the broader goals of the project. Pursuing every single request — especially those with limited appeal — could quickly make the project unmanageable. 🤔
